@@ -168,3 +168,4 @@ Use Cloudflare Workers static assets. Your domain's DNS is already on Cloudflare
 - Handles are 2-3/4 tall, centered at Z 23. A full-height 2x4 handle would have overlapped the upper window panes.
 - Lid prop bolts and pins are 3 long, not 2-1/2, so they reach through the prop, rail and wall panel.
 - Only the two long top plates get the 9.5 degree bevel.
+- The shopping list now gives a size or spec for every item, and adds parts the first list missed: cat flap machine screws, snap links for the hasps and 1 in. screws for the service door frame. `design.mjs` has the current list. The total is $570 before tax.

@@ -30,6 +30,8 @@ export function check() {
   const ledgesFit = strips % 2 && 95.5 - lastUsed >= 47;
   const sticks = Math.ceil(strips / 2) + (ledgesFit ? 1 : whole);
   if (sticks > 9) bad.push(`Needs ${sticks} 2x4s, list has 9`);
+  // Every item needs a size in its name, unless it is sold by the gallon.
+  for (const [q, n] of P.materials.flatMap(g => g[1])) if (!/\d/.test(n.replace(/100%/, '')) && !/gallon/.test(q)) bad.push(`No size given for: ${n}`);
   if (bad.length) { console.error(bad.join('\n')); process.exit(1); }
   const total = P.materials.flatMap(g => g[1]).reduce((a, r) => a + r[3], 0);
   console.log(`Checks pass. 2x2 strips ${strips} (last uses ${lastUsed.toFixed(1)} in.), whole 2x4s ${whole}, sticks ${sticks}. Materials $${total}.`);

@@ -1,6 +1,6 @@
 // Every number the site shows comes from here. All dimensions are inches.
 // Axes: X 0 = house side, 30 = yard side. Y 0 = front end, 54 = back end. Z = height above ground.
-export const REV = { number: 1, date: 'December 20, 2026' };
+export const REV = { number: 2, date: 'December 20, 2026' };
 
 export const T = 11 / 32;   // wall and roof plywood
 export const F = 15 / 32;   // floor plywood
@@ -92,48 +92,57 @@ export const sheets = [
 export const materials = [
   ['Wood and plywood', [
     ['2 sheets', '11/32 in. x 4 ft x 8 ft BC sanded pine plywood, exterior glue', 'Four walls', 74],
-    ['1 sheet', '11/32 in. x 4 ft x 8 ft sheathing plywood, exterior glue', 'Roof deck, service door, cat door covers', 24],
-    ['1 sheet', '15/32 in. x 4 ft x 8 ft sheathing plywood, exterior glue', 'Lower floor and second floor', 30],
-    ['1', '4x4 x 10 ft pressure-treated, ground-contact rated', 'Two skids', 17],
-    ['1', '2x4 x 10 ft pressure-treated', 'Four crossmembers', 8],
-    ['1', '2x6 x 8 ft pressure-treated', 'Wheel arms. Only 3 ft is needed, so a short piece is fine', 10],
-    ['9', '2x4 x 8 ft untreated, straight', 'All framing, ledges and handles. Includes 1 spare if you cut carefully', 38],
-    ['3', '1x2 x 8 ft pine', 'Service door frame, ramp treads, lid props, floor stiffener', 8],
-    ['1', '1x10 x 4 ft pine', 'Ramp and two cat door hoods', 12]]],
+    ['1 sheet', '11/32 in. x 4 ft x 8 ft CDX pine sheathing plywood', 'Roof deck, service door, cat door covers', 24],
+    ['1 sheet', '15/32 in. x 4 ft x 8 ft CDX pine sheathing plywood', 'Lower floor and second floor', 30],
+    ['1', '4x4 x 10 ft pressure-treated pine, ground-contact rated (UC4A)', 'Two skids. Actual size 3-1/2 x 3-1/2 in.', 17],
+    ['1', '2x4 x 10 ft pressure-treated pine, ground-contact rated (UC4A)', 'Four crossmembers. Actual size 1-1/2 x 3-1/2 in.', 8],
+    ['1', '2x6 x 8 ft pressure-treated pine, ground-contact rated (UC4A)', 'Wheel arms. Actual size 1-1/2 x 5-1/2 in. Only 3 ft is needed, so a short piece is fine', 10],
+    ['9', '2x4 x 8 ft kiln-dried spruce-pine-fir, untreated, No. 2 or better', 'All framing, ledges and handles. Pick straight ones. Includes 1 spare if you cut carefully', 38],
+    ['3', '1x2 x 8 ft pine board', 'Service door frame, ramp treads, lid props, floor stiffener. Actual size 3/4 x 1-1/2 in.', 8],
+    ['1', '1x10 x 4 ft pine board', 'Ramp and two cat door hoods. Actual size 3/4 x 9-1/4 in.', 12]]],
   ['Windows and cat flaps', [
-    ['1 sheet', 'Clear acrylic, 36 x 48 in., about 0.093 in. thick', 'Six window panes and two cat flaps', 50],
-    ['1 set', '3/16 x 36 in. rod, 4 nylon cable clamps, 4 plastic turn buttons, 2 plastic snap hooks, 3 ft nylon cord, 2 small magnets with plates', 'Two cat flaps, with hold-open and hold-closed fixings', 19],
-    ['4 rolls', 'Foam weatherstrip, 3/8 in. wide x 17 ft', 'Behind panes, service door and lid', 16]]],
+    ['1 sheet', 'Clear acrylic, 36 x 48 in., 0.093 in. (3/32) thick, UV-resistant', 'Six window panes and two cat flaps', 50],
+    ['4 rolls', 'Closed-cell foam weatherstrip, adhesive-backed, 3/8 in. wide x 3/16 in. thick x 17 ft', 'Behind panes, service door and lid', 16],
+    ['1', 'Zinc-plated steel rod, smooth, 3/16 in. diameter x 36 in.', 'Cat flap pivots, cut into two 8-5/8 in. lengths', 4],
+    ['4', 'Nylon cable clamps (P-clips) for 3/16 in. cable, with a #8 or #10 screw hole', 'Two per cat flap', 3],
+    ['4', '#8-32 x 1/2 in. stainless machine screws, each with a washer and nylon lock nut', 'Clamps to cat flaps', 2],
+    ['4', 'Plastic turn buttons, 2 in. long, single center screw hole', 'Hold the cat door covers on, two per door', 4],
+    ['2', 'Plastic snap hooks, 2 in. long, for 1/8 in. cord', 'Hold the cat flaps open', 3],
+    ['3 ft', 'Braided nylon cord, 1/8 in. diameter', 'Ties the snap hooks to the end ledges', 2],
+    ['4', 'Disc magnets, adhesive-backed, 1/2 in. diameter x 1/16 in. thick', 'One pair per cat flap', 4]]],
   ['Finish and weatherproofing', [
-    ['1 gallon', 'Exterior acrylic paint, light color', 'All untreated wood, two coats', 35],
-    ['1 gallon', 'White elastomeric roof coating', 'Roof deck, two coats. Check that the label allows plywood, or add the primer it calls for', 42],
-    ['2', 'Aluminum drip edge, 10 ft', 'All four roof edges', 18],
-    ['1 tube', 'Exterior sealant', 'Outside corners, hoods and fastener holes', 6],
-    ['8 oz', 'Waterproof wood glue', 'Floor and wall plywood', 6],
-    ['1 roll', '1/2 in. hardware cloth, 2 x 5 ft', 'Seven vents', 12]]],
+    ['1 gallon', 'Exterior 100% acrylic latex paint, self-priming, satin, light color', 'All untreated wood, two coats', 35],
+    ['1 gallon', 'White acrylic elastomeric roof coating', 'Roof deck, two coats. Check that the label allows plywood, or add the primer it calls for', 42],
+    ['2', 'White aluminum drip edge, L-shaped, about 1-1/2 x 1-1/2 in. x 10 ft', 'All four roof edges', 18],
+    ['1 tube', 'Paintable exterior polyurethane sealant, 10 oz cartridge', 'Outside corners, hoods and fastener holes', 6],
+    ['1 bottle', 'Waterproof wood glue, Type I, 8 oz', 'Floor and wall plywood', 6],
+    ['1 roll', 'Galvanized hardware cloth, 1/2 in. mesh, 19 gauge, 24 in. x 5 ft', 'Seven vents', 12]]],
   ['Hardware', [
-    ['3', '3 in. loose-pin hinges, galvanized', 'Roof lid', 12],
-    ['2', 'Hasps', 'Yard side of the lid', 8],
-    ['2', '3 in. T-hinges, galvanized', 'Service door', 6],
-    ['2', 'Barrel bolts', 'Service door', 7],
-    ['8', '1/4 x 4 in. galvanized carriage bolts, with washers and nuts', 'Four handles', 9],
-    ['2 sets', '1/4 x 3 in. bolt with lock nut, and 1/4 x 3 in. clevis pin with clip', 'Two lid props', 7],
-    ['2', '3 in. corner braces', 'Ramp hooks', 4],
-    ['2', '8 in. flat-free wheels, 1/2 in. bore', 'Wheel kit', 20],
-    ['1', '1/2 x 24 in. galvanized threaded rod, with 8 nuts and washers', 'Axle', 9],
-    ['4', '3/8 x 6 in. galvanized bolts, with washers and wing nuts', 'Wheel arms', 8]]],
+    ['3', 'Loose-pin butt hinges, 3 x 3 in. (opened flat), galvanized, with screws', 'Roof lid. Each leaf is 1-1/2 in., the same height as the lid rail', 12],
+    ['2', 'Safety hasps with fixed staple, 3 in. long, galvanized, with screws', 'Yard side of the lid', 8],
+    ['2', 'Spring snap links (carabiners), 2 in. long, 3/16 in. thick, zinc-plated', 'Keep the hasps shut', 3],
+    ['2', 'Light-duty T-hinges, 3 in. strap, galvanized, with screws', 'Service door', 6],
+    ['2', 'Surface-mount barrel bolts, 3 in. long, galvanized, with screws', 'Service door', 7],
+    ['8', '1/4-20 x 4 in. galvanized carriage bolts, each with one 1/4 in. flat washer and hex nut', 'Four handles', 9],
+    ['2', '1/4-20 x 3 in. galvanized hex bolts, each with two 1/4 in. flat washers and a nylon lock nut', 'Lid prop pivots', 3],
+    ['2', '1/4 x 3 in. zinc-plated clevis pins, each with a hairpin clip', 'Hold the lid props open', 4],
+    ['2', 'Corner braces (L-brackets), 3 x 3 in., 3/4 in. wide, zinc-plated, with screws', 'Ramp hooks', 4],
+    ['2', 'Flat-free wheels, 8 in. diameter, 1/2 in. bore, hub no wider than 2-1/4 in., rated 100 lb or more each', 'Wheel kit', 20],
+    ['1', '1/2-13 x 24 in. galvanized threaded rod, with eight 1/2 in. hex nuts and eight 1/2 in. flat washers', 'Wheel axle', 9],
+    ['4', '3/8-16 x 6 in. galvanized hex bolts, each with two 3/8 in. flat washers and a wing nut', 'Wheel arms to skids', 8]]],
   ['Fasteners', [
-    ['300', '1-1/4 in. exterior screws', 'Plywood', 14],
-    ['150', '2-1/2 in. exterior screws', 'Framing', 13],
-    ['25', '3-1/2 in. exterior screws, rated for treated wood', 'Skids', 7],
-    ['60', '#8 x 1/2 in. stainless pan-head screws', 'Window panes. Longer screws will poke through inside', 8],
-    ['1 box', '3/8 in. galvanized staples', 'Hardware cloth', 4]]],
+    ['300', '#8 x 1-1/4 in. exterior coated deck screws', 'Plywood to framing, ramp treads, turn buttons', 14],
+    ['20', '#8 x 1 in. exterior coated deck screws', 'Service door frame and floor stiffener. Longer screws will poke through', 3],
+    ['150', '#8 x 2-1/2 in. exterior coated deck screws', 'Framing and ledges', 13],
+    ['25', '#10 x 3-1/2 in. exterior coated deck screws, rated for treated wood', 'Crossmembers to skids', 7],
+    ['60', '#8 x 1/2 in. stainless pan-head sheet metal screws', 'Window panes (40) and drip edge (20). Longer screws will poke through inside', 8],
+    ['1 box', 'Galvanized T50 staples, 3/8 in. leg, 1,000 count', 'Hardware cloth', 4]]],
 ];
-export const optional = 'Two ground anchors and a ratchet strap, about $20. Recommended: the box is light enough to tip in a strong storm.';
+export const optional = 'Two 15 in. screw-in steel ground anchors and one 1 in. x 15 ft ratchet strap, about $20. Recommended: the box is light enough to tip in a strong storm.';
 
 export const tools = [
   ['Cutting and shaping', ['Table saw, to rip 2x4s and bevel the top plates', 'Miter saw', 'Circular saw or track saw', 'Jigsaw, or the CNC for all plywood openings', 'Router with roundover bit, for handle grips', 'Fine-tooth plastic blade, for acrylic', 'Tin snips, for hardware cloth and drip edge', 'Hacksaw, for the rods']],
-  ['Drilling and fastening', ['Drill and impact driver', 'Bits: 3/16, 1/4, 3/8, 1/2 in., countersink, and a pilot bit for the screws', 'Staple gun', 'Wrench or socket set', 'Clamps, at least six']],
+  ['Drilling and fastening', ['Drill and impact driver', 'Bits: 3/16, 1/4, 3/8, 1/2 in., countersink, and a pilot bit for the screws', 'Staple gun that takes T50 staples', 'Wrench or socket set', 'Clamps, at least six']],
   ['Measuring', ['Tape measure', 'Framing square', 'Level', 'Bevel gauge or digital angle finder']],
   ['Finishing', ['Sander with 80 and 120 grit', 'Brushes and roller', 'Caulk gun']],
   ['Safety', ['Eye and ear protection', 'Dust mask', 'Gloves for hardware cloth']],
@@ -146,8 +155,8 @@ export const steps = [
   { t: 'Put on the walls', d: 'skins', use: '4 wall panels', body: ['Cut the openings first. Round the cat door corners and sand every edge a cat can touch.', 'Attach the two end panels, then the two long panels, which cover the end panel edges.', 'Glue every contact face and screw every 6 in. with 1-1/4 in. screws. The glued plywood is what makes the box stiff enough to carry.', 'Keep the bottom edges 3-1/2 in. above the ground so water drips clear of the floor. Seal the outside corners.'] },
   { t: 'Add ledges, vents and handles', d: 'ledges', use: '4 ledges, 4 handles, 8 carriage bolts, 2 hoods, hardware cloth', body: ['Screw the ledges to the rails with their tops at 22-1/2 in. above the ground. End ledges are 2x4s laid flat.', 'Staple hardware cloth inside the four high vents. Fold all cut wire ends away from the inside.', 'Bolt on the handles through the end rails, with the round bolt heads inside.', 'Screw a hood above each cat door from inside, sloping down and away. Seal its top edge.'] },
   { t: 'Paint', d: 'paint', use: 'Exterior acrylic paint, 1 gallon', body: ['Fill gaps, sand, and wipe off the dust.', 'Paint inside and out, two coats. Paint the loose floor panels, ramp, door and covers too.', 'Use a light color. It keeps the box cooler in the morning sun.'] },
-  { t: 'Fit windows, service door and cat flaps', d: 'flap', use: '6 panes, 2 flaps, 2 covers, service door, plastic fixings', body: ['Run foam tape around each window. Drill oversize holes in the acrylic and fix each pane with #8 x 1/2 in. screws, snug but not tight.', 'Screw a 1x2 frame to the back of the service door. Hang it with the T-hinges and fit both barrel bolts.', 'Hang each flap from a 3/16 in. rod with two nylon clamps. Set the rod 1/4 in. below the cat door header, with its ends in the post and mullion. Add the magnet at the bottom.', 'Tie a snap hook to the end ledge to hold the flap open. Fit two turn buttons outside to hold the cover on.', 'Test each flap three ways: swinging, held open, and covered.'] },
-  { t: 'Build and hang the roof lid', d: 'lidopen', use: '2 lid rails, 4 rafters, roof deck, drip edge, 3 hinges, 2 hasps, 2 props', body: ['Screw the lid frame together, then glue and screw the deck on. Overhang is 4 in. on the yard side, 3 in. at each end and 1 in. on the house side.', 'Fit the drip edge and roll on two coats of roof coating.', 'Put foam tape on the wall tops. Hang the lid on the house side with the three loose-pin hinges, and fit both hasps on the yard side.', 'Pivot a prop 12 in. from the hinge line at each end. Pin it to the lid to hold it open at 75 degrees.'] },
-  { t: 'Make the second floor and ramp', d: 'inside', use: 'Beam, 2 floor panels, ramp board, 7 treads, 2 corner braces', body: ['Half-lap the ends of the beam 3/4 in. deep and cut matching notches in the long ledges, so its top sits flush with them.', 'Cut the 10 x 17 in. ramp opening in the back panel. Glue a 1x2 under its long edge.', 'Glue and screw the treads to the ramp, 4 in. apart. Screw the two corner braces to the top end so they hook over the floor edge.', 'Drop everything in without fasteners. Check that the ramp, both panels and the beam lift out by hand.'] },
+  { t: 'Fit windows, service door and cat flaps', d: 'flap', use: '6 panes, 2 flaps, 2 covers, service door, plastic fixings', body: ['Run foam tape around each window. Drill oversize holes in the acrylic and fix each pane with #8 x 1/2 in. screws, snug but not tight.', 'Glue a 1x2 frame to the back of the service door and fix it with 1 in. screws. Hang it with the T-hinges and fit both barrel bolts. Pack each bolt keeper out with an 11/32 in. plywood scrap, because the door sits proud of the wall.', 'Hang each flap from a 3/16 in. rod with two nylon clamps. Set the rod 1/4 in. below the cat door header, with its ends in the post and mullion. Stick one magnet to the bottom of the flap and its pair to a 15/32 in. plywood scrap on the bottom plate, so they just attract.', 'Drill a 3/8 in. hole near the flap bottom and tie a snap hook to the end ledge, to hold the flap open. Fit two turn buttons outside, on 11/32 in. plywood scraps, to hold the cover on.', 'Test each flap three ways: swinging, held open, and covered.'] },
+  { t: 'Build and hang the roof lid', d: 'lidopen', use: '2 lid rails, 4 rafters, roof deck, drip edge, 3 hinges, 2 hasps, 2 props', body: ['Screw the lid frame together, then glue and screw the deck on. Overhang is 4 in. on the yard side, 3 in. at each end and 1 in. on the house side.', 'Fit the drip edge with 1/2 in. pan-head screws, file off any tips that show underneath, then roll on two coats of roof coating.', 'Put foam tape on the wall tops. Hang the lid on the house side with the three loose-pin hinges, and fit both hasps on the yard side, in line with the studs on each side of the upper window.', 'Pivot a prop 12 in. from the hinge line at each end. Pin it to the lid to hold it open at 75 degrees.'] },
+  { t: 'Make the second floor and ramp', d: 'inside', use: 'Beam, 2 floor panels, ramp board, 7 treads, 2 corner braces', body: ['Half-lap the ends of the beam 3/4 in. deep and cut matching notches in the long ledges, so its top sits flush with them.', 'Cut the 10 x 17 in. ramp opening in the back panel. Glue a 1x2 under its long edge and fix it with 1 in. screws.', 'Glue and screw the treads to the ramp, 4 in. apart. Screw the two corner braces to the top end so they hook over the floor edge.', 'Drop everything in without fasteners. Check that the ramp, both panels and the beam lift out by hand.'] },
   { t: 'Fit the wheels and test everything', d: 'roll', use: '2 wheel arms, axle, 2 wheels, 4 bolts with wing nuts', body: ['Bolt the arms to the skids and fit the axle and wheels. They should hang 1/2 in. off the ground when the box is level.', 'Lift the front end by its handles and roll the box. Take the wheel kit off once it is in place, because it blocks the back cat door.', 'Spray the roof and walls with a hose and look for leaks. Feel the whole inside for sharp points.', 'Lift it with two people, with the lid, second floor and ramp removed.', 'Let it air out until the paint smell is gone before cats use it.'] },
 ];
